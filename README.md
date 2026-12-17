@@ -47,7 +47,7 @@ PROGRAM:
 <div class="card"><img src="images/vikram_raj.svg" alt="Vikram Raj"><h3>Vikram Raj</h3><p>Floor Supervisor</p></div>
 <div class="card"><img src="images/sneha_iyer.svg" alt="Sneha Iyer"><h3>Sneha Iyer</h3><p>Customer Relations</p></div>
 </div></main>
-<footer>&copy; 2026 Meat'n Eat | Designed by SRIHARIVARSHAN</footer>
+<footer>&copy; 2026 Meat'n Eat | Designed by MOHAMED FAHEEM M</footer>
 </body>
 </html>
 
